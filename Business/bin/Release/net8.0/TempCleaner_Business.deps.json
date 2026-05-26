@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TempCleaner_Business/1.0.0": {
+        "runtime": {
+          "TempCleaner_Business.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TempCleaner_Business/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

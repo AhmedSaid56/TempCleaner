@@ -1,0 +1,11 @@
+E:\Projects\TempCleaner\Business\bin\Debug\net8.0\TempCleaner_Business.deps.json
+E:\Projects\TempCleaner\Business\bin\Debug\net8.0\TempCleaner_Business.dll
+E:\Projects\TempCleaner\Business\bin\Debug\net8.0\TempCleaner_Business.pdb
+E:\Projects\TempCleaner\Business\obj\Debug\net8.0\TempCleaner_Business.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\TempCleaner\Business\obj\Debug\net8.0\TempCleaner_Business.AssemblyInfoInputs.cache
+E:\Projects\TempCleaner\Business\obj\Debug\net8.0\TempCleaner_Business.AssemblyInfo.cs
+E:\Projects\TempCleaner\Business\obj\Debug\net8.0\TempCleaner_Business.csproj.CoreCompileInputs.cache
+E:\Projects\TempCleaner\Business\obj\Debug\net8.0\TempCleaner_Business.dll
+E:\Projects\TempCleaner\Business\obj\Debug\net8.0\refint\TempCleaner_Business.dll
+E:\Projects\TempCleaner\Business\obj\Debug\net8.0\TempCleaner_Business.pdb
+E:\Projects\TempCleaner\Business\obj\Debug\net8.0\ref\TempCleaner_Business.dll
