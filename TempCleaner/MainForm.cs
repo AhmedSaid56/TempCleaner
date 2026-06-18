@@ -29,15 +29,29 @@ namespace TempCleaner
 
                 await CleanWindowsTempAsync();
 
-                UpdateProgress(33);
+                UpdateUiAndProgress(14, @"C:\Windows\Temp");
 
                 await CleanUserTempAsync();
 
-                UpdateProgress(66);
+                UpdateUiAndProgress(29, Path.GetTempPath().ToString());
 
                 await CleanPrefetchAsync();
 
-                UpdateProgress(100);
+                UpdateUiAndProgress(43, @"C:\Windows\Prefetch");
+
+                await CleanWindowsUpdateCacheAsync();
+
+                UpdateUiAndProgress(59, @"C:\Windows\SoftwareDistribution\Download");
+
+                await CleanDirectXShaderCacheAsync();
+
+                UpdateUiAndProgress(82, Path.Combine(
+                    Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                    "D3DSCache"));
+
+                await CleanMinidumpAsync();
+
+                UpdateUiAndProgress(100, @"C:\Windows\Minidump");
 
                 ShowSuccessMessage();
             }
@@ -45,10 +59,7 @@ namespace TempCleaner
             {
                 ShowErrorMessage(ex.Message);
             }
-            finally
-            {
-                FinishCleaningUI();
-            }
+
         }
 
         private void StartCleaningUI()
@@ -60,13 +71,9 @@ namespace TempCleaner
             labelPercent.Text = "0%";
         }
 
-        private void FinishCleaningUI()
+        private void UpdateUiAndProgress(int value, string filePath)
         {
-            btnCleanTemporaryFiles.Enabled = true;
-        }
-
-        private void UpdateProgress(int value)
-        {
+            lblCleaningFilePath.Text = filePath;
             progressBar1.Value = value;
 
             labelPercent.Text = $"{value}%";
@@ -105,6 +112,41 @@ namespace TempCleaner
             });
         }
 
+        private async Task CleanWindowsUpdateCacheAsync()
+        {
+            string updateCache =
+                @"C:\Windows\SoftwareDistribution\Download";
+
+            await Task.Run(() =>
+            {
+                CleanerService.Clean(updateCache);
+            });
+        }
+
+        private async Task CleanDirectXShaderCacheAsync()
+        {
+            string directXCache =
+                Path.Combine(
+                    Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                    "D3DSCache");
+
+            await Task.Run(() =>
+            {
+                CleanerService.Clean(directXCache);
+            });
+        }
+
+        private async Task CleanMinidumpAsync()
+        {
+            string minidump =
+                @"C:\Windows\Minidump";
+
+            await Task.Run(() =>
+            {
+                CleanerService.Clean(minidump);
+            });
+        }
+
         private void ShowSuccessMessage()
         {
             MessageBox.Show(
@@ -113,6 +155,8 @@ namespace TempCleaner
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Information
             );
+
+            this.Close();
         }
 
         private void ShowErrorMessage(string message)

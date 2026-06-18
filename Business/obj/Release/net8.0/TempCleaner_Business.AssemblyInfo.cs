@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TempCleaner_Business")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7df56f8408a59b82f4992c5b229070898fc9fdbf")]
 [assembly: System.Reflection.AssemblyProductAttribute("TempCleaner_Business")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TempCleaner_Business")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

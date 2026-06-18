@@ -25,6 +25,9 @@ namespace TempCleaner
             titleLabel = new Label();
             iconPictureBox = new PictureBox();
             mainContainerPanel = new Panel();
+            lblVersion = new Label();
+            lblCleaningFilePath = new Label();
+            label1 = new Label();
             labelPercent = new Label();
             ((System.ComponentModel.ISupportInitialize)iconPictureBox).BeginInit();
             mainContainerPanel.SuspendLayout();
@@ -37,7 +40,7 @@ namespace TempCleaner
             btnCleanTemporaryFiles.Cursor = Cursors.Hand;
             btnCleanTemporaryFiles.FlatAppearance.BorderSize = 0;
             btnCleanTemporaryFiles.FlatStyle = FlatStyle.Flat;
-            btnCleanTemporaryFiles.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            btnCleanTemporaryFiles.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnCleanTemporaryFiles.ForeColor = Color.White;
             btnCleanTemporaryFiles.Location = new Point(307, 225);
             btnCleanTemporaryFiles.Name = "btnCleanTemporaryFiles";
@@ -70,7 +73,7 @@ namespace TempCleaner
             // 
             // iconPictureBox
             // 
-            iconPictureBox.Image = TempCleaner.Properties.Resources.CleanerImage;
+            iconPictureBox.Image = Properties.Resources.CleanerImage;
             iconPictureBox.Location = new Point(40, 35);
             iconPictureBox.Name = "iconPictureBox";
             iconPictureBox.Size = new Size(48, 48);
@@ -81,6 +84,9 @@ namespace TempCleaner
             // mainContainerPanel
             // 
             mainContainerPanel.BackColor = Color.White;
+            mainContainerPanel.Controls.Add(lblVersion);
+            mainContainerPanel.Controls.Add(lblCleaningFilePath);
+            mainContainerPanel.Controls.Add(label1);
             mainContainerPanel.Controls.Add(titleLabel);
             mainContainerPanel.Controls.Add(iconPictureBox);
             mainContainerPanel.Controls.Add(btnCleanTemporaryFiles);
@@ -92,6 +98,41 @@ namespace TempCleaner
             mainContainerPanel.Padding = new Padding(40);
             mainContainerPanel.Size = new Size(1087, 536);
             mainContainerPanel.TabIndex = 2;
+            // 
+            // lblVersion
+            // 
+            lblVersion.AccessibleName = "lbl6";
+            lblVersion.AutoSize = true;
+            lblVersion.BackColor = Color.White;
+            lblVersion.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblVersion.ForeColor = Color.FromArgb(29, 185, 84);
+            lblVersion.Location = new Point(438, 424);
+            lblVersion.Name = "lblVersion";
+            lblVersion.Size = new Size(197, 41);
+            lblVersion.TabIndex = 8;
+            lblVersion.Text = "Version 1.1.0";
+            // 
+            // lblCleaningFilePath
+            // 
+            lblCleaningFilePath.AccessibleName = "";
+            lblCleaningFilePath.AutoSize = true;
+            lblCleaningFilePath.Font = new Font("Bodoni MT", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblCleaningFilePath.ForeColor = Color.FromArgb(29, 185, 84);
+            lblCleaningFilePath.Location = new Point(170, 141);
+            lblCleaningFilePath.Name = "lblCleaningFilePath";
+            lblCleaningFilePath.Size = new Size(0, 23);
+            lblCleaningFilePath.TabIndex = 7;
+            // 
+            // label1
+            // 
+            label1.AccessibleName = "lbl6";
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Location = new Point(38, 134);
+            label1.Name = "label1";
+            label1.Size = new Size(126, 31);
+            label1.TabIndex = 6;
+            label1.Text = "Cleaning : ";
             // 
             // labelPercent
             // 
@@ -132,5 +173,8 @@ namespace TempCleaner
         private System.Windows.Forms.PictureBox iconPictureBox;
         private System.Windows.Forms.Panel mainContainerPanel;
         private System.Windows.Forms.Label labelPercent;
+        private Label label1;
+        private Label lblCleaningFilePath;
+        private Label lblVersion;
     }
 }

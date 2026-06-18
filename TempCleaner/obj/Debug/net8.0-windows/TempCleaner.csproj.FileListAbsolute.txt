@@ -19,3 +19,4 @@ E:\Projects\TempCleaner\TempCleaner\obj\Debug\net8.0-windows\refint\TempCleaner.
 E:\Projects\TempCleaner\TempCleaner\obj\Debug\net8.0-windows\TempCleaner.pdb
 E:\Projects\TempCleaner\TempCleaner\obj\Debug\net8.0-windows\TempCleaner.genruntimeconfig.cache
 E:\Projects\TempCleaner\TempCleaner\obj\Debug\net8.0-windows\ref\TempCleaner.dll
+E:\Projects\TempCleaner\TempCleaner\obj\Debug\net8.0-windows\TempCleaner.sourcelink.json
